@@ -30,9 +30,9 @@ new IntersectionObserver((es, o) => es.forEach(e => {
 
 /* ===== FITUR 4: Filter portfolio + modal detail ===== */
 const works = [
-  {t:'Presentasi Canva',      c:'desain', d:'Desain slide presentasi (PPT) menggunakan Canva.', img:'images/ppt.jpg'},
-  {t:'Desain di Figma',       c:'desain', d:'Karya desain yang dibuat menggunakan Figma.', img:'images/figma.jpg'},
-  {t:'Website My Digital CV', c:'web',    d:'Pengembangan website CV interaktif menggunakan HTML, CSS, dan JavaScript.', img:'images/website.jpg'}
+  {t:'Presentasi Canva',      c:'desain', d:'Desain slide presentasi (PPT) menggunakan Canva.', img:'ppt.jpg'},
+  {t:'Desain di Figma',       c:'desain', d:'Karya desain yang dibuat menggunakan Figma.', img:'figma.jpg'},
+  {t:'Website My Digital CV', c:'web',    d:'Pengembangan website CV interaktif menggunakan HTML, CSS, dan JavaScript.', img:'website.jpg'}
 ];
 const box = document.getElementById('works'), modal = document.getElementById('modal');
 works.forEach(w => {
