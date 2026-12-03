@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Digital CV – Gita Cantika</title>
+<!-- Font dari Google Fonts (offline otomatis memakai Georgia / Arial) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- ===== NAVBAR: tautan anchor (#id) ke setiap <section> ===== -->
+<nav>
+  <span class="logo">Gita</span>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact Me</a></li>
+  </ul>
+  <button id="themeBtn" class="ghost" aria-label="Ganti tema">Mode Gelap</button>
+</nav>
+
+<main>
+<!-- ===== 1. HOME ===== -->
+<section id="home">
+  <div>
+    <p class="label">My Digital CV</p>
+    <h1>Gita <em>Cantika</em></h1>
+    <div id="typing" aria-live="polite"></div>
+    <p>Halo, saya Gita. Saya tertarik pada desain web dan UI/UX, serta senang menuangkan ide kreatif menjadi tampilan yang menarik.</p>
+    <div class="btns">
+      <a class="btn" href="#portfolio">Lihat Karya</a>
+      <a class="btn ghost" href="#contact">Hubungi Saya</a>
+      <button class="ghost" onclick="window.print()">Cetak CV</button>
+    </div>
+    <div class="facts">
+      <div><b>Meulaboh</b><span>Domisili</span></div>
+      <div><b>Teknologi Informasi</b><span>Program studi</span></div>
+      <div><b>2023</b><span>Angkatan</span></div>
+    </div>
+  </div>
+  <!-- GANTI src dengan foto Anda, mis. foto.jpg -->
+  <div class="frame">
+    <img class="photo" src="foto.jpg" alt="Foto Gita Cantika" onerror="this.removeAttribute('src')">
+    <div class="badge">Terbuka untuk magang</div>
+  </div>
+</section>
+
+<!-- ===== 2. ABOUT ME ===== -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <p class="quote">Saya mahasiswa Teknologi Informasi yang tertarik pada desain web dan UI/UX. Saya orang yang kreatif dan mudah bekerja sama. Tujuan saya adalah meraih karier yang sukses, terus berkembang, dan mandiri secara finansial.</p>
+    <dl>
+      <div><dt>Nama</dt><dd>Gita Cantika</dd></div>
+      <div><dt>Lahir</dt><dd>Meulaboh, 25 Agustus 2005</dd></div>
+      <div><dt>Domisili</dt><dd>Johan Pahlawan, Aceh Barat</dd></div>
+      <div><dt>Minat</dt><dd>Desain Web, UI/UX</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===== 3. EDUCATION ===== -->
+<section id="education">
+  <h2>Education</h2>
+  <div>
+    <div class="row"><div class="yr">2023 – sekarang</div><div><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar, Meulaboh</p></div></div>
+    <div class="row"><div class="yr">2020 – 2023</div><div><h3>SMA Negeri 02 Meulaboh</h3><p>Jurusan MIPA</p></div></div>
+    <div class="row"><div class="yr">2017 – 2020</div><div><h3>SMP Negeri 03 Meulaboh</h3><p>Meulaboh</p></div></div>
+    <div class="row"><div class="yr">2011 – 2017</div><div><h3>SD Negeri 20 Meulaboh</h3><p>Meulaboh</p></div></div>
+  </div>
+</section>
+
+<!-- ===== 4. SKILLS (data-level dibaca JS untuk mengisi bar) ===== -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills" id="skillGrid">
+    <div><h3>Pengembangan Web</h3>
+      <div class="skill"><div><span>HTML</span><span>75%</span></div><div class="bar"><i data-level="75"></i></div></div>
+      <div class="skill"><div><span>CSS</span><span>70%</span></div><div class="bar"><i data-level="70"></i></div></div>
+      <div class="skill"><div><span>PHP</span><span>55%</span></div><div class="bar"><i data-level="55"></i></div></div>
+      <div class="skill"><div><span>MySQL</span><span>55%</span></div><div class="bar"><i data-level="55"></i></div></div>
+    </div>
+    <div><h3>Desain</h3>
+      <div class="skill"><div><span>Canva</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+      <div class="skill"><div><span>Figma</span><span>65%</span></div><div class="bar"><i data-level="65"></i></div></div>
+    </div>
+    <div><h3>Umum</h3>
+      <div class="skill"><div><span>Microsoft Word</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+      <div class="skill"><div><span>Microsoft Excel</span><span>65%</span></div><div class="bar"><i data-level="65"></i></div></div>
+      <div class="skill"><div><span>Microsoft PowerPoint</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. EXPERIENCE & ACHIEVEMENT ===== -->
+<section id="experience">
+  <h2>Experience &amp; Achievement</h2>
+  <div class="cols">
+    <div><h3 class="sub">Pengalaman</h3>
+      <div class="row"><div class="yr">2021</div><div><h3>Bendahara PMR</h3><p>Dipercaya memegang posisi bendahara di Palang Merah Remaja.</p></div></div>
+    </div>
+    <div><h3 class="sub">Proyek</h3>
+      <div class="row"><div class="yr">2026</div><div><h3>Website My Digital CV</h3><p>Proyek UAS Aplikasi Berbasis Web berupa website CV interaktif.</p></div></div>
+    </div>
+    <!-- Kolom Sertifikat & Prestasi -->
+    <div class="wide"><h3 class="sub">Sertifikat &amp; Prestasi</h3>
+      <div class="row">
+        <div class="yr">2024</div>
+        <div>
+          <h3>Fundamental SQL Using SELECT Statement</h3>
+          <p>Sertifikat penyelesaian dari DQLab (bekerja sama dengan UMN).</p>
+          <div class="more" style="font-size:.8rem;color:var(--gold);margin-top:10px">Klik gambar untuk memperbesar</div>
+        </div>
+        <img class="cert" src="sertifikat-sql.jpg" alt="Sertifikat DQLab Fundamental SQL" onclick="openCert(this.src)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. PORTFOLIO (filter + modal) ===== -->
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="filters">
+    <button data-f="all">Semua</button>
+    <button data-f="web" class="off">Web</button>
+    <button data-f="desain" class="off">Desain</button>
+  </div>
+  <div class="grid" id="works"></div>
+</section>
+
+<!-- ===== 7. CONTACT ME ===== -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <div>
+      <p class="big">Punya proyek atau peluang? <em>Mari berbincang.</em></p>
+      <p>Saya terbuka untuk kesempatan magang.</p>
+      <ul>
+        <li><span>Email</span><a href="mailto:gitacantika258@gmail.com">gitacantika258@gmail.com</a></li>
+        <li><span>Telepon</span>085314825148</li>
+        <li><span>Lokasi</span>Johan Pahlawan, Aceh Barat</li>
+        <li><span>GitHub</span><a href="https://github.com/Gita258" target="_blank" rel="noopener">github.com/Gita258</a></li>
+      </ul>
+    </div>
+    <form id="form" class="card" novalidate>
+      <label>Nama<input id="fn" type="text"></label><div class="err" id="e1"></div>
+      <label>Email<input id="fe" type="email"></label><div class="err" id="e2"></div>
+      <label>Pesan<textarea id="fm" rows="4"></textarea></label><div class="err" id="e3"></div>
+      <button type="submit">Kirim Pesan</button>
+      <div id="ok" role="status" style="color:var(--gold);font-size:.9rem"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><span>© 2026 Gita Cantika</span><span>UAS Aplikasi Berbasis Web · Universitas Teuku Umar</span></footer>
+<button id="toTop" class="ghost" aria-label="Kembali ke atas">Atas</button>
+
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="card"><h3 id="mt"></h3><p id="md" style="margin:10px 0 22px"></p><button id="mc">Tutup</button></div>
+</div>
+
+<!-- Modal gambar sertifikat -->
+<div id="certModal" role="dialog" aria-modal="true">
+  <img id="certBig" alt="Sertifikat">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
